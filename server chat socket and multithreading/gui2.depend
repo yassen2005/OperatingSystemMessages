@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1765043099 source:c:\users\elatty\desktop\onee\gui2\main.cpp
+	<iostream>
+	<winsock2.h>
+	<ws2tcpip.h>
+	<thread>
+	<vector>
+	<mutex>
+	<algorithm>
+
